@@ -1,0 +1,28 @@
+{"Time":"2026-06-10T08:00:00Z","Action":"run","Package":"github.com/example/calc","Test":"TestAdd"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestAdd","Output":"=== RUN   TestAdd\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestAdd","Output":"--- PASS: TestAdd (0.00s)\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"pass","Package":"github.com/example/calc","Test":"TestAdd","Elapsed":0.002}
+{"Time":"2026-06-10T08:00:00Z","Action":"run","Package":"github.com/example/calc","Test":"TestSubtract"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestSubtract","Output":"=== RUN   TestSubtract\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestSubtract","Output":"--- PASS: TestSubtract (0.01s)\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"pass","Package":"github.com/example/calc","Test":"TestSubtract","Elapsed":0.010}
+{"Time":"2026-06-10T08:00:00Z","Action":"run","Package":"github.com/example/calc","Test":"TestMultiply"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestMultiply","Output":"=== RUN   TestMultiply\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestMultiply","Output":"    calc_test.go:30: expected 20 got 15\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestMultiply","Output":"--- FAIL: TestMultiply (0.00s)\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"fail","Package":"github.com/example/calc","Test":"TestMultiply","Elapsed":0.003}
+{"Time":"2026-06-10T08:00:00Z","Action":"run","Package":"github.com/example/calc","Test":"TestDivide"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestDivide","Output":"=== RUN   TestDivide\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestDivide","Output":"    calc_test.go:45: division by zero should panic\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestDivide","Output":"--- FAIL: TestDivide (0.00s)\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"fail","Package":"github.com/example/calc","Test":"TestDivide","Elapsed":0.004}
+{"Time":"2026-06-10T08:00:00Z","Action":"run","Package":"github.com/example/calc","Test":"TestPower"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestPower","Output":"=== RUN   TestPower\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestPower","Output":"--- SKIP: TestPower (0.00s)\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"skip","Package":"github.com/example/calc","Test":"TestPower","Elapsed":0.001}
+{"Time":"2026-06-10T08:00:00Z","Action":"run","Package":"github.com/example/calc","Test":"TestSqrt"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestSqrt","Output":"=== RUN   TestSqrt\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Test":"TestSqrt","Output":"--- PASS: TestSqrt (0.02s)\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"pass","Package":"github.com/example/calc","Test":"TestSqrt","Elapsed":0.020}
+{"Time":"2026-06-10T08:00:00Z","Action":"output","Package":"github.com/example/calc","Output":"FAIL\n"}
+{"Time":"2026-06-10T08:00:00Z","Action":"fail","Package":"github.com/example/calc","Elapsed":0.500}

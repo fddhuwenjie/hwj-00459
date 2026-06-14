@@ -1,0 +1,82 @@
+{
+  "created": 1718000000.0,
+  "duration": 3.45,
+  "exitcode": 1,
+  "root": "/home/user/project",
+  "environment": {},
+  "summary": {
+    "collected": 6,
+    "passed": 3,
+    "failed": 2,
+    "skipped": 1,
+    "total": 6
+  },
+  "tests": [
+    {
+      "nodeid": "tests/test_api.py::test_get_user",
+      "outcome": "passed",
+      "duration": 0.234,
+      "setup": {"duration": 0.01, "outcome": "passed"},
+      "call": {"duration": 0.224, "outcome": "passed"},
+      "teardown": {"duration": 0.0, "outcome": "passed"}
+    },
+    {
+      "nodeid": "tests/test_api.py::test_post_user",
+      "outcome": "passed",
+      "duration": 0.456,
+      "setup": {"duration": 0.01, "outcome": "passed"},
+      "call": {"duration": 0.446, "outcome": "passed"},
+      "teardown": {"duration": 0.0, "outcome": "passed"}
+    },
+    {
+      "nodeid": "tests/test_api.py::test_put_user",
+      "outcome": "failed",
+      "duration": 0.512,
+      "setup": {"duration": 0.01, "outcome": "passed"},
+      "call": {
+        "duration": 0.502,
+        "outcome": "failed",
+        "crash": {
+          "path": "tests/test_api.py",
+          "lineno": 45,
+          "message": "assert response.status_code == 200"
+        },
+        "longrepr": "def test_put_user():\n    response = client.put('/api/users/1', json={'name': 'Updated'})\n>   assert response.status_code == 200\nE   assert 400 == 200\nE    +  where 400 = <Response [400 Bad Request]>.status_code\n\ntests/test_api.py:45: AssertionError"
+      },
+      "teardown": {"duration": 0.0, "outcome": "passed"}
+    },
+    {
+      "nodeid": "tests/test_db.py::test_db_connection",
+      "outcome": "passed",
+      "duration": 1.234,
+      "setup": {"duration": 0.5, "outcome": "passed"},
+      "call": {"duration": 0.734, "outcome": "passed"},
+      "teardown": {"duration": 0.0, "outcome": "passed"}
+    },
+    {
+      "nodeid": "tests/test_db.py::test_db_query",
+      "outcome": "failed",
+      "duration": 0.890,
+      "setup": {"duration": 0.5, "outcome": "passed"},
+      "call": {
+        "duration": 0.390,
+        "outcome": "failed",
+        "crash": {
+          "path": "tests/test_db.py",
+          "lineno": 22,
+          "message": "OperationalError: no such table: users"
+        },
+        "longrepr": "def test_db_query():\n    conn = get_connection()\n>   cur = conn.execute('SELECT * FROM users')\nE   sqlite3.OperationalError: no such table: users\n\ntests/test_db.py:22: OperationalError"
+      },
+      "teardown": {"duration": 0.0, "outcome": "passed"}
+    },
+    {
+      "nodeid": "tests/test_slow.py::test_performance",
+      "outcome": "skipped",
+      "duration": 0.001,
+      "setup": {"duration": 0.0, "outcome": "passed"},
+      "call": {"duration": 0.0, "outcome": "skipped", "longrepr": "Skipped: slow test, run manually"},
+      "teardown": {"duration": 0.0, "outcome": "passed"}
+    }
+  ]
+}

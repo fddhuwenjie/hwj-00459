@@ -1,0 +1,87 @@
+{
+  "stats": {
+    "start": "2026-06-10T09:30:00.000Z",
+    "end": "2026-06-10T09:30:05.200Z",
+    "duration": 5200,
+    "tests": 7,
+    "passes": 4,
+    "failures": 2,
+    "pending": 1
+  },
+  "tests": [],
+  "pending": [],
+  "failures": [],
+  "passes": [],
+  "suites": [
+    {
+      "title": "User API",
+      "tests": [
+        {
+          "title": "should create a user",
+          "fullTitle": "User API should create a user",
+          "duration": 120,
+          "currentRetry": 0,
+          "state": "passed"
+        },
+        {
+          "title": "should fetch user by id",
+          "fullTitle": "User API should fetch user by id",
+          "duration": 85,
+          "currentRetry": 0,
+          "state": "passed"
+        },
+        {
+          "title": "should return 404 for missing user",
+          "fullTitle": "User API should return 404 for missing user",
+          "duration": 60,
+          "currentRetry": 0,
+          "state": "failed",
+          "err": {
+            "message": "expected status 404 but got 200",
+            "stack": "AssertionError: expected status 404 but got 200\n    at Context.<anonymous> (test/user.test.js:34:21)\n    at processTicksAndRejections (node:internal/process/task_queues:96:5)"
+          }
+        }
+      ],
+      "suites": [
+        {
+          "title": "Authentication",
+          "tests": [
+            {
+              "title": "should login with valid credentials",
+              "fullTitle": "User API Authentication should login with valid credentials",
+              "duration": 150,
+              "currentRetry": 0,
+              "state": "passed"
+            },
+            {
+              "title": "should reject invalid password",
+              "fullTitle": "User API Authentication should reject invalid password",
+              "duration": 95,
+              "currentRetry": 0,
+              "state": "passed"
+            },
+            {
+              "title": "should generate valid JWT token",
+              "fullTitle": "User API Authentication should generate valid JWT token",
+              "duration": 200,
+              "currentRetry": 0,
+              "state": "failed",
+              "err": {
+                "message": "token signature verification failed",
+                "stack": "JsonWebTokenError: invalid signature\n    at verify (node_modules/jsonwebtoken/verify.js:133:19)\n    at Context.<anonymous> (test/user.test.js:78:28)"
+              }
+            },
+            {
+              "title": "should handle expired tokens",
+              "fullTitle": "User API Authentication should handle expired tokens",
+              "duration": 0,
+              "currentRetry": 0,
+              "state": "pending"
+            }
+          ],
+          "suites": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="JUnitExamples" tests="8" failures="2" errors="1" skipped="1">
+  <testsuite name="com.example.UserServiceTest" tests="4" failures="1" errors="0" skipped="1" timestamp="2026-06-10T10:00:00" time="2.345">
+    <testcase classname="com.example.UserServiceTest" name="testCreateUser" time="0.523"/>
+    <testcase classname="com.example.UserServiceTest" name="testUpdateUser" time="0.312"/>
+    <testcase classname="com.example.UserServiceTest" name="testDeleteUser" time="0.890">
+      <failure message="Expected user to be deleted but found in database" type="AssertionError">
+java.lang.AssertionError: Expected user to be deleted but found in database
+    at com.example.UserServiceTest.testDeleteUser(UserServiceTest.java:45)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+    at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:50)
+      </failure>
+    </testcase>
+    <testcase classname="com.example.UserServiceTest" name="testListUsers" time="0.001">
+      <skipped message="Requires database connection, skipping in CI"/>
+    </testcase>
+  </testsuite>
+  <testsuite name="com.example.AuthServiceTest" tests="4" failures="1" errors="1" skipped="0" timestamp="2026-06-10T10:00:02" time="1.234">
+    <testcase classname="com.example.AuthServiceTest" name="testLoginSuccess" time="0.210"/>
+    <testcase classname="com.example.AuthServiceTest" name="testLoginWrongPassword" time="0.180"/>
+    <testcase classname="com.example.AuthServiceTest" name="testTokenExpiry" time="0.445">
+      <failure message="Token did not expire at expected time" type="AssertionError">
+java.lang.AssertionError: Token did not expire at expected time
+Expected: is &lt;true&gt;
+     but: was &lt;false&gt;
+    at com.example.AuthServiceTest.testTokenExpiry(AuthServiceTest.java:78)
+      </failure>
+    </testcase>
+    <testcase classname="com.example.AuthServiceTest" name="testTokenValidation" time="0.300">
+      <error message="NullPointerException when validating null token" type="java.lang.NullPointerException">
+java.lang.NullPointerException: Cannot invoke "String.length()" because "token" is null
+    at com.example.AuthService.validateToken(AuthService.java:123)
+    at com.example.AuthServiceTest.testTokenValidation(AuthServiceTest.java:92)
+      </error>
+    </testcase>
+  </testsuite>
+</testsuites>

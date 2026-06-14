@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RunCurrent" tests="5" failures="2" errors="0" skipped="0">
+  <testsuite name="LoginTests" tests="5" failures="2" errors="0" skipped="0">
+    <testcase classname="LoginTests" name="test_login_success" time="0.1"/>
+    <testcase classname="LoginTests" name="test_login_wrong_password" time="0.15"/>
+    <testcase classname="LoginTests" name="test_login_locked_user" time="0.18"/>
+    <testcase classname="LoginTests" name="test_logout" time="0.08">
+      <failure message="Logout returned 500 error">AssertionError</failure>
+    </testcase>
+    <testcase classname="LoginTests" name="test_session_timeout" time="0.25">
+      <failure message="Session did not timeout properly">AssertionError</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
